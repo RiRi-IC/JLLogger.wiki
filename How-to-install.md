@@ -12,4 +12,6 @@ Run the plugins command in the console or player to check if JLLogger is enabled
 Note: If the plugin is enabled it will be displayed in green and if it is disabled it will be displayed in red.
 Common mistake: The plugin doesn't support the server version you're using.
 If the problem persists, please submit an issue in the GitHub repository.
-## 5.Learn how to use it
+
+***
+Next Step→[How to use](https://github.com/RiRi-IC/JLLogger/wiki/How-to-use/)
